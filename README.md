@@ -18,9 +18,10 @@ Its main purpouse is just sitting on a desk and looking nice, nothing much besid
 ## Schematics & PCB
 ![sch](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/schematic.png)
 ![PCB](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/PCB.png)
-## Renders [WIP]
+## Renders
 ![PCB](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/PCB-render.png)
 ![V0](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/dashboard-render-nocase.png)
+![assembly](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/V1assembly.png)
 ## Bill of materials
 |Name                           |Purpose                                   |Quantity|Total Cost (USD)|Link                                                |Distributor    |
 |-------------------------------|------------------------------------------|--------|----------------|----------------------------------------------------|---------------|
