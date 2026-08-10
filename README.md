@@ -8,12 +8,12 @@ Its main purpouse is just sitting on a desk and looking nice, nothing much besid
 - Weather
 - [WIP]
 # Part List
-- [Seeed Studio Xiao ESP32-S3 Plus](https://kamami.pl/xiao/1195704-xiao-esp32s3-plus-plytka-rozwojowa-z-mikrokontrolerem-esp32s3-5906623496303.html)
-- [Waveshare 4.2" e-ink display](https://botland.com.pl/wyswietlacze-e-paper/9655-e-paper-e-ink-42-400x300px-modul-z-wyswietlaczem-spi-waveshare-13353-5904422338312.html)
-- [4000mAh li-po](https://pl.aliexpress.com/item/1005009203240917.htm)
-- 2 * 100kOhm Resistors -- i already own them
+- Seeed Studio Xiao ESP32-S3 Plus
+- Waveshare 4.2" e-ink display
+- 4000mAh li-po
+- 2 * 100kOhm Resistors
 - JST-BEC female connector
-- Male pin headers 8x2.54mm -- They come with the display
+- Male and female pin headers 8x2.54mm
 # Media
 ## Schematics & PCB
 ![sch](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/schematic.png)
@@ -27,7 +27,10 @@ Its main purpouse is just sitting on a desk and looking nice, nothing much besid
 |-------------------------------|------------------------------------------|--------|----------------|----------------------------------------------------|---------------|
 |JST-PH 2.0 Female              |Connecting the battery to the mcu         |1       |0.00            |N/A                                                 |Me             |
 |100kOhm Resistors              |Safely reading the volatage of the battery|2       |0.00            |N/A                                                 |My resistor kit|
-|4000mAh li-po battery          |The power source                          |1       |15.61           |https://pl.aliexpress.com/item/1005009889665207.html|AliExpress     |
-|Seeed Studio Xiao ESP32-S3 Plus|MCU                                       |1       |13.23           |https://pl.aliexpress.com/item/1005008329745247.html|AliExpress     |
-|Waveshare 4.2" e-ink display   |The display                               |1       |34.76           |https://pl.aliexpress.com/item/1005012036132680.html|AliExpress     |
-|PCB                            |It's... Well a PCB                        |1       |10.00           |https://jlcpcb.com                                  |JLCPCB         |       
+|4000mAh li-po battery          |The power source                          |1       |14.20           |https://pl.aliexpress.com/item/1005009212214659.html|AliExpress     |
+|Seeed Studio Xiao ESP32-S3 Plus|MCU                                       |1       |14.29           |https://pl.aliexpress.com/item/1005008329745247.html|AliExpress     |
+|Waveshare 4.2" e-ink display   |The display                               |1       |35.15           |https://pl.aliexpress.com/item/1005012036132680.html|AliExpress     |
+|PCB                            |It's... Well a PCB                        |1       |10.00           |https://jlcpcb.com                                  |JLCPCB         |  
+|Male pin headers               |Connecting the display to the pcb         |1       |1.04            |https://pl.aliexpress.com/item/1005012870954370.html|AliExpress     |  
+|Female pin headers             |Connecting the display to the pcb         |1       |3.55            |https://pl.aliexpress.com/item/1005003610333849.html|AliExpress     |
+|TOTAL                          |COST IN USD                               |        |78.23           |                                                    |               |
