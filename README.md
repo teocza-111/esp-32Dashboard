@@ -14,6 +14,8 @@ Its main purpouse is just sitting on a desk and looking nice, nothing much besid
 - 2 * 100kOhm Resistors
 - JST-BEC female connector
 - Male and female pin headers 8x2.54mm
+# Firmware
+Uploading the firmware is simple enough, open the .ino file in Arduino IDE and upload it into your Esp32
 # Media
 ## Schematics & PCB
 ![sch](https://github.com/teocza-111/esp-32Dashboard/blob/main/Media/schematic.png)
